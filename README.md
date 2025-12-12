@@ -3,8 +3,6 @@ Red Supply - A Blood Bank Directory
 A lightweight PHP-based directory that displays all blood banks of a selected Indian state in a clean, searchable UI.
 It includes a simple backend, ETL automation using Python, and map integration for better location visibility.
 
-Live Project: https://prachisingh.infinityfree.me
-
 Tech Stack: PHP • MySQL • HTML/CSS • JavaScript • Python (ETL)
 
 Project Overview - 
